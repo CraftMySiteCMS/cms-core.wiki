@@ -1,7 +1,7 @@
 # Développement :
 
 ## Commenter son code
-`<?php
+```<?php
 /**
  * Elève une valeur à la puissance 3
  * @param float $x valeur à mettre au cube
@@ -10,7 +10,7 @@
 function cube($x) {
      return $x*$x*$x;
 }
-?>`
+?>```
 
 ## Utilisation du camelCase : 
 $date
